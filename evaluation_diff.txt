@@ -1,0 +1,94 @@
+diff --git a/evaluatin.ipynb b/evaluatin.ipynb
+index 89fe9ec..5cf47dc 100644
+--- a/evaluatin.ipynb
++++ b/evaluatin.ipynb
+@@ -2,7 +2,7 @@
+  "cells": [
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 1,
+    "id": "ee91acdc",
+    "metadata": {},
+    "outputs": [],
+@@ -18,7 +18,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 2,
+    "id": "41681ccd",
+    "metadata": {},
+    "outputs": [],
+@@ -29,7 +29,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 3,
+    "id": "33690430",
+    "metadata": {},
+    "outputs": [],
+@@ -41,7 +41,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 4,
+    "id": "0edb909d",
+    "metadata": {},
+    "outputs": [],
+@@ -53,7 +53,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 5,
+    "id": "8f297629",
+    "metadata": {},
+    "outputs": [],
+@@ -65,7 +65,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 6,
+    "id": "c45470f3",
+    "metadata": {},
+    "outputs": [],
+@@ -77,7 +77,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 7,
+    "id": "810af129",
+    "metadata": {},
+    "outputs": [],
+@@ -93,7 +93,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 8,
+    "id": "53d60506",
+    "metadata": {},
+    "outputs": [],
+@@ -114,7 +114,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 9,
+    "id": "0a2f026a",
+    "metadata": {},
+    "outputs": [
+@@ -146,7 +146,7 @@
+   },
+   {
+    "cell_type": "code",
+-   "execution_count": null,
++   "execution_count": 10,
+    "id": "784e6b23",
+    "metadata": {},
+    "outputs": [
